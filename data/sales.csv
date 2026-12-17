@@ -1,0 +1,11 @@
+Unnamed: id,customer_name,product_name,quantity,price,total,date,bill_id
+1,Rohan Sharma,Milk,2,30,2026-12-10,Bill001
+2,Priya Verma,Rice,5,60,300,2026-12-10,Bill002
+3,Amit Patel,Bread,3,40,120,2026-12-11,Bill003
+4,Neha Singh,Apple,2,120,240,2026-12-11,Bill004
+5,Rohit Kumar,Banana,4,50,200,2026-12-12,Bill005
+6,Pooja Jain,Orange,3,80,240,2026-12-12,Bill006
+7,Ankit Gupta,Tomato,5,30,150,2026-12-13,Bill007
+8,Simran Kaur,Paneer,2,90,180,2026-12-13,Bill008
+9,Vikas Yadav,Tea,1,150,150,2026-12-14,Bill009
+10,Meera Joshi,Chocolate,4,50,200,2026-12-14,Bill010

@@ -1,0 +1,51 @@
+product_id,product_name,category,price,quantity,expiry_date
+101,bread,bakery,40.0,45,2026-12-15
+102,rice,grains,70.0,50,2027-06-30
+103,apple,fruits,120.0,40,2026-12-18
+104,potato,vegetables,25.0,40,2026-12-25
+105,kiwi,fruits,100.0,45,2026-12-23
+106,oranges,fruits,78.0,34,2026-12-23
+107,grapes,fruits,100.0,80,26-12-23
+108,mangos,fruits,100.0,50,26-12-31
+109,wheat,grain,80.0,100,2026-12-23
+110,nuts,dryfruits,400.0,5,2026-6-6
+111,tea,drinks,90.0,5,2026-12-31
+112,ginger,vegetables,80.0,20,2026-3-5
+113,onion,vegetables,80.0,50,2026-2-24
+114,tomato,vegetables,50.0,25,2016-3-25
+115,pulse,grain,120.0,50,2026-6-15
+116,cabbage,vegetables,50.0,5,2025-4-5
+117,pasta,grain,80.0,45,2026-4-30
+118,Guava,Fruits,60,40,10-02-2027
+119,Watermelon,Fruits,55,35,10-02-2027
+120,Papaya,Fruits,55,35,10-02-2027
+121,Pineapple,Fruits,55,35,10-02-2027
+122,Carrot,Vegetables,45,34,10-02-2027
+123,Cabbage,Vegetables,34,45,10-02-2027
+124,Cauliflower,Vegetables,45,34,10-02-2027
+125,Spinach,Vegetables,23,34,10-02-2027
+126,Cucumber,Vegetables,70,45,10-02-2027
+127,Green peas, Vegetables,60,45,10-02-2027
+128,Curd,Dairy,35,40,10-02-2027
+129,Butter,Dairy,60,30,10-02-2027
+130,Cheese,Dairy,110,25,10-02-2027
+131,Paneer,Dairy,250,20,10-02-2027
+132,Ghee,Dairy,250,20,15-03-2027
+133,Coffee,Beverages,200,25,15-02-2028
+134,Biscuits,Snacks,30,70,15-02-2027
+135,Chips,Snacks,20,30,15-05-2027
+136,Chocolate,Snacks,50,45,15-07-2027
+137,Oats,Grains,95,45,15-11-2027
+138,Moong Dal,Grains,95,45,15-11-2027
+139,chana Dal,Grains,95,23,15-01-2028
+140,Sugar,Essentials,70,100,15-01-2028
+141,Salt,Essentials,20,100,15-02-2028
+142,Detergent,Household,90,30,15-02-2028
+143,Brinjal,Vegetables,45,23,01-01-2027
+144,Kismis,Dryfruits,45,200,15-05-2027
+145,Soyachunks,Grains,45,60,13-05-2027
+146,Masoor Dal,Grains,45,100,15-05-2027
+147,Arhar Dal,Grains,45,120,15-06-2027
+148,Semolina,Grains,45,70,12-05-2027
+149,Custard apple,Fruits,45,60,01-01-2027
+150,Drumstick,Vegetables,40,50,15-01-2027
